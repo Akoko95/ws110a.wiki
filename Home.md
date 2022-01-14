@@ -1,6 +1,5 @@
 NOTE | CONTENT
 -----|--------
-
  I | [Java Script](1th.md)
  II | [JS](2th.md)
  III | [JS](3th.md)
